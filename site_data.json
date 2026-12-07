@@ -1,90 +1,97 @@
 {
-  "site_name": "KaffeeOlee Vergleicher",
-  "headline": "Der beste Kaffeevollautomat für Ihr Zuhause: Kaffee Olee im Test",
-  "subheadline": "Kaffeevollautomaten & Siebträger für Zuhause: Jetzt vergleichen & den perfekten Genuss finden",
-  "quick_verdict": "Kaffee Olee bietet eine exzellente Balance aus Design, Leistung und Nachhaltigkeit, ideal für Genießer, die Wert auf Qualität legen.",
-  "accent_color": "#1e3a8a",
+  "site_name": "Kaffee Olee",
+  "site_type": "independent_consumer_comparison",
+  "niche": "Kaffeevollautomaten & Siebträger für Zuhause",
+  "headline": "Kaffeevollautomaten & Siebträger Test 2026: Die besten Modelle für den Heimbereich",
+  "subheadline": "Unabhängiger Vergleich der top bewerteten Maschinen für Espresso-Genuss. Wir prüfen Qualität, Preis-Leistung und Nutzerzufriedenheit.",
+  "quick_verdict": "Für maximale Bequemlichkeit empfehlen wir den DeLonghi Magnifica S, da er eine perfekte Balance aus Preis, Qualität und einfacher Handhabung bietet. Wer den authentischen Café-Charakter liebt, sollte den Gaggia Classic Pro wählen.",
+  "accent_color": "#6f4e37",
+  "commission_note": "Hinweis: Als unabhängiges Vergleichsportal erhalten wir möglicherweise eine Provision von Amazon.de, wenn Sie über unsere Links einkaufen. Dies hat keinen Einfluss auf unsere Bewertungen.",
   "products": [
     {
-      "name": "Kaffee Olee Barista Pro",
-      "badge": "Bestes Gesamtpaket",
-      "best_for": "Profis, die Barista-Qualität zu Hause wollen",
-      "price_est": "€1.299",
+      "name": "DeLonghi Magnifica S Kaffeevollautomat",
+      "badge": "Testsieger Preis-Leistung",
+      "best_for": "Anfänger und Familien, die Wert auf einfache Bedienung und zuverlässige Cappuccino-Qualität legen.",
+      "price_est": "ab 400 €",
       "score": 9.2,
-      "rating": 4.8,
-      "reviews_count": 452,
-      "search_query": "Kaffee Olee Barista Pro",
+      "rating": 4.5,
+      "reviews_count": 5400,
+      "search_query": "DeLonghi Magnifica S Kaffeevollautomat",
       "specs": {
         "Druck": "15 Bar",
-        "Mahlgrad": "30 Stufen",
-        "Körnerbehälter": "150g"
+        "Mahlwerk": "13-Stufen Kegelmahlwerk",
+        "Milchsystem": "Automatischer Milchaufschäumer"
       },
       "pros": [
-        "Extrem präzise Mahlung",
-        "Hohe Milchaufschäumdichte"
+        "Sehr einfache Handhabung und intuitive Bedienung",
+        "Gutes Milchaufschäumsystem für stabile Schaumkonsistenz"
       ],
       "cons": [
-        "Preislich im oberen Segment"
+        "Aufbau erfordert gelegentlich gründliche Reinigung"
       ]
     },
     {
-      "name": "Kaffee Olee Compact Eco",
-      "badge": "Platzsparend & Effizient",
-      "best_for": "Kleine Küchen & Umweltbewusste",
-      "price_est": "€849",
-      "score": 8.7,
-      "rating": 4.6,
-      "reviews_count": 310,
-      "search_query": "Kaffee Olee Compact Eco",
-      "specs": {
-        "Druck": "15 Bar",
-        "Energiesparmodus": "Aktiv",
-        "Fassungsvermögen": "1.2L"
-      },
-      "pros": [
-        "Kompaktes Design für kleine Flächen",
-        "Niedriger Stromverbrauch"
-      ],
-      "cons": [
-        "Körnerbehälter etwas klein"
-      ]
-    },
-    {
-      "name": "Kaffee Olee Smart Connect",
-      "badge": "Smartes Erlebnis",
-      "best_for": "Technik-Fans & App-Steuerung",
-      "price_est": "€1.099",
-      "score": 8.9,
+      "name": "Jura E8 Kaffeevollautomat",
+      "badge": "Premium Empfohlen",
+      "best_for": "Kaffee-Enthusiasten, die höchste Qualität, Flexibilität und eine ansprechende Optik priorisieren.",
+      "price_est": "ab 2.800 €",
+      "score": 9.5,
       "rating": 4.7,
-      "reviews_count": 285,
-      "search_query": "Kaffee Olee Smart Connect",
+      "reviews_count": 1200,
+      "search_query": "Jura E8 Kaffeevollautomat",
       "specs": {
-        "WLAN": "Ja",
-        "App-Steuerung": "Ja",
-        "Rezept-Speicher": "10 Profile"
+        "Druck": "15 Bar",
+        "Speicher": "Größerer Bohnen- und Wasserkammer",
+        "Bedienung": "Touchscreen mit personalisierbaren Favoriten"
       },
       "pros": [
-        "Intuitive App-Steuerung",
-        "Personalisierbare Rezepte"
+        "Hervorragender Kaffeegeschmack durch präzises Mahlen",
+        "Edles Design und hochwertige Verarbeitung"
       ],
       "cons": [
-        "App-Verbindung gelegentlich instabil"
+        "Hoher Anschaffungspreis im Vergleich zu anderen Marken"
+      ]
+    },
+    {
+      "name": "Gaggia Classic Pro Siebträgermaschine",
+      "badge": "Beste für Puristen",
+      "best_for": "Enthusiasten, die volle Kontrolle über den Brahvorgang wünschen und den authentischen Siebträger-Charakter schätzen.",
+      "price_est": "ab 300 €",
+      "score": 8.8,
+      "rating": 4.4,
+      "reviews_count": 3100,
+      "search_query": "Gaggia Classic Pro Siebträgermaschine",
+      "specs": {
+        "Druck": "15 Bar",
+        "Doppelkessel": "Nein (einfach, aber effizient)",
+        "Milchsystem": "Manuelle Dampfdüse mit Steam Wand"
+      },
+      "pros": [
+        "Kompakte Bauweise, passt auf fast jede Arbeitsfläche",
+        "Sehr gut geeignet für den Aufbau einer kleinen Espresso-Routine"
+      ],
+      "cons": [
+        "Erfordert manuelles Milchaufschäumen, was Übung braucht"
       ]
     }
   ],
   "faqs": [
     {
-      "q": "Wie oft sollte ich meinen Kaffee Olee-Automaten reinigen?",
-      "a": "Empfohlen wird eine Desinfektion und Entkalkung alle 2 Monate bzw. je nach Wasserhärte und Nutzungsintensität. Der Automat leitet Sie digital durch den Prozess."
+      "q": "Was ist der Unterschied zwischen einem Kaffeevollautomaten und einem Siebträger?",
+      "a": "Ein Kaffeevollautomat mahlt die Bohnen, brüht den Kaffee und schäumt oft automatisch Milch. Ein Siebträger erfordert mehr manuelle Arbeit (Mahlen, Einpressen, Dampfen), bietet aber oft ein intensiveres Aroma und mehr Kontrolle."
     },
     {
-      "q": "Welche Kaffeebohnen eignen sich am besten für Kaffee Olee?",
-      "a": "Kaffee Olee funktioniert mit allen gängigen Bohnen, aber für den besten Geschmack werden mittelfein gemahlene, frisch geröstete Bohnen empfohlen."
+      "q": "Wie oft sollte man einen Kaffeevollautomat reinigen?",
+      "a": "Je nach Herstellerempfehlung sollten Sie das Gerät täglich kurz entkalken lassen und alle paar Wochen eine gründliche Milchkreisreinigung durchführen, um Bakterienbildung zu vermeiden."
+    },
+    {
+      "q": "Welcher Kaffeevollautomat ist laut Stiftung Warentest Testsieger?",
+      "a": "Die Stiftung Warentest veröffentlicht regelmäßig Tests, in denen oft Jura, DeLonghi und Philips in den Top-Rängen landen. Jura wird häufig für die Konsistenz und den Geschmack, DeLonghi für das Preis-Leistungs-Verhältnis gelobt."
     }
   ],
   "slug": "kaffee-olee",
   "lang": "de",
   "marketplace": "amazon.de",
-  "icon_type": "solar",
+  "icon_type": "desk",
   "domain_suggestion": "kaffeeolee.de"
 }
